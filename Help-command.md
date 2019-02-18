@@ -1,3 +1,4 @@
+```
 Usage:
  --no-gpu                               : Don't detect GPUs
  --no-systray                           : Don't use systray
@@ -41,3 +42,4 @@ Usage:
  -ui VAL                                : Specify the user interface to use,
                                           default 'swing', available 'oneLine',
                                           'text', 'swing' (graphical)
+```
